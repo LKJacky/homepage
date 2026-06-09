@@ -1,0 +1,167 @@
+{
+  "basics": {
+    "name": "Kai Liu (刘凯)",
+    "label": "PhD Student at Tongji University & Shanghai AI Lab",
+    "email": "jackyliukai@outlook.com",
+    "phone": "(+86) 13881055026",
+    "website": "https://academicpages.github.io",
+    "summary": "I am a jointly trained PhD student at Tongji University and Shanghai AI Lab studying linear-complexity LLMs from a systems perspective, with a focus on advancing them toward real-world deployment.",
+    "location": {
+      "address": "",
+      "postalCode": "",
+      "city": "Shanghai",
+      "countryCode": "CN",
+      "region": "China"
+    },
+    "profiles": [
+      {
+        "network": "GitHub",
+        "username": "LKJacky",
+        "url": "https://github.com/LKJacky"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Shanghai AI Lab",
+      "position": "Engineer",
+      "company": "Shanghai AI Lab",
+      "startDate": "2022.7",
+      "endDate": "2024.8",
+      "summary": "Worked on model pruning and vision-language models.",
+      "highlights": [
+        "Contributed to engineering projects spanning model pruning, large-scale training systems, and LLM infrastructure.",
+        "Built research and production-oriented tooling for deep learning workflows."
+      ]
+    },
+    {
+      "name": "Baidu Research",
+      "position": "Intern",
+      "company": "Baidu Research",
+      "startDate": "2021.6",
+      "endDate": "2022.1",
+      "summary": "Worked on vision transformers.",
+      "highlights": [
+        "Contributed to research on transformer model architecture design."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Tongji University & Shanghai AI Lab",
+      "area": "Linear-complexity LLMs",
+      "studyType": "",
+      "startDate": "2024.9",
+      "endDate": "2027.6 (expected)",
+      "gpa": null,
+      "courses": []
+    },
+    {
+      "institution": "Sun Yat-sen University",
+      "area": "Model Pruning",
+      "studyType": "",
+      "startDate": "2020.9",
+      "endDate": "2022.7",
+      "gpa": null,
+      "courses": []
+    },
+    {
+      "institution": "Minzu University of China",
+      "area": "Sociology",
+      "studyType": "",
+      "startDate": "2016.9",
+      "endDate": "2020.6",
+      "gpa": null,
+      "courses": []
+    }
+  ],
+  "skills": [
+    {
+      "name": "Research and Engineering",
+      "keywords": [
+        "Linear-complexity LLMs",
+        "Model architecture design",
+        "Large-scale pre-training",
+        "Supervised fine-tuning",
+        "Reinforcement learning",
+        "Infrastructure development"
+      ]
+    },
+    {
+      "name": "Systems and Tools",
+      "keywords": [
+        "Python",
+        "PyTorch",
+        "CUDA",
+        "Triton",
+        "PyTorch FX",
+        "SimpleLLM",
+        "XTuner"
+      ]
+    }
+  ],
+  "languages": [],
+  "interests": [],
+  "references": [],
+  "publications": [
+    {
+      "name": "Scaling up the State Size of RNN LLMs for Long-Context Scenarios",
+      "publisher": "ACL 2025",
+      "releaseDate": "2025-01-01",
+      "website": "https://aclanthology.org/2025.acl-long.564/",
+      "summary": "First-author paper on scaling recurrent LLM state size for long-context scenarios."
+    },
+    {
+      "name": "Smooth Reading: Bridging the Gap of Recurrent LLMs to Self-Attention LLMs on Long-Context Understanding",
+      "publisher": "ICLR 2026",
+      "releaseDate": "2026-01-01",
+      "website": "https://iclr.cc/virtual/2026/poster/10010461",
+      "summary": "First-author paper introducing agentic inference to improve data locality and long-context understanding."
+    },
+    {
+      "name": "Architecture-Aware Reinforcement Learning Makes Sliding-Window Attention Competitive in Math Reasoning",
+      "publisher": "Under review",
+      "releaseDate": "2026-01-01",
+      "website": "https://1drv.ms/b/c/6caf2ab0d86f3355/IQCca1wGjiIORJd8dCXg-lNlAWu2Beddw02gb5daFgI1z9M?e=LPQ9VO",
+      "summary": "First-author work using reinforcement learning to improve sliding-window attention models on mathematical reasoning."
+    },
+    {
+      "name": "SimpleLLM: A Self-Contained Infrastructure for Research",
+      "publisher": "Engineering",
+      "releaseDate": "2025-01-01",
+      "website": "",
+      "summary": "Unified infrastructure for SFT, RL, inference, and evaluation across self-attention and linear-complexity LLMs."
+    },
+    {
+      "name": "Dynamic Group Transformer: A General Vision Transformer Backbone with Dynamic Group Attention",
+      "publisher": "IJCAI 2022",
+      "releaseDate": "2022-01-01",
+      "website": "https://www.ijcai.org/proceedings/2022/166",
+      "summary": "First-author paper on dynamic group attention for vision transformer backbones."
+    },
+    {
+      "name": "Differential Model Scaling using Differential Topk",
+      "publisher": "ICML 2024",
+      "releaseDate": "2024-01-01",
+      "website": "https://icml.cc/virtual/2024/poster/33641",
+      "summary": "First-author paper on differential model scaling and top-k based pruning."
+    },
+    {
+      "name": "General Pruning Framework: Pruning Any Model Automatically in MMRazor",
+      "publisher": "Engineering",
+      "releaseDate": "2023-01-01",
+      "website": "https://github.com/open-mmlab/mmrazor",
+      "summary": "Engineering contribution to a general pruning framework for automating model pruning."
+    },
+    {
+      "name": "XTuner: A Large-Scale LLM Training System Based on FSDP for InternLM",
+      "publisher": "Engineering",
+      "releaseDate": "2024-01-01",
+      "website": "https://github.com/internLM/xtuner",
+      "summary": "Engineering contribution to a large-scale LLM training system based on FSDP for InternLM."
+    }
+  ],
+  "presentations": [],
+  "teaching": [],
+  "portfolio": []
+}
