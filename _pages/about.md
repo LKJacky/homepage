@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: ""
+title: "Kai Liu (刘凯)"
 author_profile: true
 redirect_from:
   - /about/
